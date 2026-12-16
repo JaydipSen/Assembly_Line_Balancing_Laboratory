@@ -1,6 +1,0 @@
-streamlit>=1.32
-pandas>=2.0
-numpy>=1.26
-plotly>=5.18
-networkx>=3.2
-pulp>=2.8
